@@ -2,16 +2,16 @@
 
 本仓库只存放 **位置胶囊** Android 调试工具的安装包、签名更新清单与公开说明；不包含源代码、发布令牌或签名私钥。
 
-## 最新版本：v1.5.5（versionCode 155）
+## 最新版本：v1.5.6（versionCode 156）
 
 | 变体 | 说明 | 大小 | 下载 |
 | --- | --- | ---: | --- |
-| lite | 全 ABI，无原生库；仅在线大模型 API | 318,506 字节 | [LocationCapsule_1.5.5_lite.apk](https://github.com/onesmor/location-capsule-releases/releases/download/capsule-v1.5.5/LocationCapsule_1.5.5_lite.apk) |
-| full | 仅 arm64-v8a；内置 ONNX 与 llama.cpp 运行时 | 9,019,164 字节 | [LocationCapsule_1.5.5_full.apk](https://github.com/onesmor/location-capsule-releases/releases/download/capsule-v1.5.5/LocationCapsule_1.5.5_full.apk) |
+| lite | 全 ABI，无原生库；仅在线大模型 API | 318,584 字节 | [LocationCapsule_1.5.6_lite.apk](https://github.com/onesmor/location-capsule-releases/releases/download/capsule-v1.5.6/LocationCapsule_1.5.6_lite.apk) |
+| full | 仅 arm64-v8a；内置 ONNX 与 llama.cpp 运行时 | 9,019,242 字节 | [LocationCapsule_1.5.6_full.apk](https://github.com/onesmor/location-capsule-releases/releases/download/capsule-v1.5.6/LocationCapsule_1.5.6_full.apk) |
 
 - 签名更新清单：https://raw.githubusercontent.com/onesmor/location-capsule-releases/main/location_update.json
 - 发布时间：2026-12-19
-- 更新说明：修复 Redmi K90 启动闪退（搜索按钮 ImageButton 类型转换异常）；修复首页三个 Tab 同时重叠显示；内置更新源切换为 GitHub 公开仓库 onesmor/location-capsule-releases。
+- 更新说明：修复 Android 15 模拟位置写入失败、通知栏 RemoteViews 崩溃、模型管理弹窗按钮不显示、取消更新安装后卡住、地图选点按钮对比度与旧地名残留、状态残留及助手虚假成功提示。
 
 ## 应用内检查更新
 
